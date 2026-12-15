@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="OverloadSkill" format=3]
+
+[ext_resource type="Script" path="res://scripts/skills/overload_skill.gd" id="1_skill"]
+
+[resource]
+script = ExtResource("1_skill")
+name = "Magic Overload"
+kind = 2
+description = "Unleashes a massive explosion of white magic around you: 1500 damage and a 2.5 s stun to every enemy within 25 m. Needs a full ultimate gauge, filled by dealing and taking damage. Can't be interrupted."
+icon = 4
+color = Color(1, 1, 1, 1)
+cooldown = 0.0
+interruptible = false

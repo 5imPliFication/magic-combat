@@ -1,0 +1,92 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/dummy.gd" id="1_script"]
+
+[sub_resource type="CapsuleShape3D" id="Shape_body"]
+radius = 0.6
+height = 2.5
+
+[sub_resource type="StandardMaterial3D" id="Mat_wood"]
+albedo_color = Color(0.4, 0.27, 0.16, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Mat_straw"]
+albedo_color = Color(0.78, 0.66, 0.38, 1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="Mat_sack"]
+albedo_color = Color(0.6, 0.52, 0.4, 1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="Mat_paint"]
+albedo_color = Color(0.65, 0.12, 0.1, 1)
+roughness = 0.9
+
+[sub_resource type="CylinderMesh" id="Mesh_post"]
+material = SubResource("Mat_wood")
+top_radius = 0.07
+bottom_radius = 0.09
+height = 2.3
+radial_segments = 8
+
+[sub_resource type="CapsuleMesh" id="Mesh_body"]
+material = SubResource("Mat_straw")
+radius = 0.4
+height = 1.1
+
+[sub_resource type="BoxMesh" id="Mesh_arms"]
+material = SubResource("Mat_wood")
+size = Vector3(1.7, 0.1, 0.1)
+
+[sub_resource type="SphereMesh" id="Mesh_head"]
+material = SubResource("Mat_sack")
+radius = 0.26
+height = 0.5
+
+[sub_resource type="CylinderMesh" id="Mesh_target"]
+material = SubResource("Mat_paint")
+top_radius = 0.18
+bottom_radius = 0.18
+height = 0.02
+
+[sub_resource type="CylinderMesh" id="Mesh_base"]
+material = SubResource("Mat_wood")
+top_radius = 0.35
+bottom_radius = 0.45
+height = 0.15
+radial_segments = 10
+
+[node name="Dummy" type="CharacterBody3D"]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_script")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0)
+shape = SubResource("Shape_body")
+
+[node name="Model" type="Node3D" parent="."]
+
+[node name="Base" type="MeshInstance3D" parent="Model"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+mesh = SubResource("Mesh_base")
+
+[node name="Post" type="MeshInstance3D" parent="Model"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, 0)
+mesh = SubResource("Mesh_post")
+
+[node name="Body" type="MeshInstance3D" parent="Model"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.35, 0)
+mesh = SubResource("Mesh_body")
+
+[node name="Arms" type="MeshInstance3D" parent="Model"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0)
+mesh = SubResource("Mesh_arms")
+
+[node name="Head" type="MeshInstance3D" parent="Model"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0)
+mesh = SubResource("Mesh_head")
+
+[node name="Target" type="MeshInstance3D" parent="Model"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 1.4, -0.4)
+mesh = SubResource("Mesh_target")

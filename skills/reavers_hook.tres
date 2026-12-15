@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HookSkill" format=3]
+
+[ext_resource type="Script" path="res://scripts/sword/hook_skill.gd" id="1_skill"]
+
+[resource]
+script = ExtResource("1_skill")
+name = "Reaver's Hook"
+description = "Hurls a chained hook (up to 35 m): the enemy it catches is dragged right in front of you and stunned for 0.8 s, 60 damage. Aims like Piercing Ray: locks 0.2 s before landing, so a late juke or dash slips it. Walls stop the chain. If it catches a wall or the ground instead, it yanks you a quarter of the way there and lets go: your momentum carries you on, so it doubles as a movement skill."
+icon = 5
+color = Color(0.75, 0.8, 0.85, 1)
+energy_cost = 30.0
+cooldown = 10.0
+skill_range = 35.0
+hit_radius = 1.2

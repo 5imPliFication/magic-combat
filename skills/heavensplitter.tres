@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SplitterSkill" format=3]
+
+[ext_resource type="Script" path="res://scripts/sword/splitter_skill.gd" id="1_skill"]
+
+[resource]
+script = ExtResource("1_skill")
+name = "Heavensplitter"
+kind = 2
+description = "Raise the sword into a blade of light, then bring it down: a vertical slash 90 m long along the ground (walls stop it), 1800 damage to everything in its plane at any height. The line locks 0.2 s before it falls: step 2 m aside to escape; jumping doesn't. Can't be interrupted."
+icon = 9
+color = Color(1, 0.93, 0.75, 1)
+cooldown = 0.0
+interruptible = false
+skill_range = 90.0
+hit_radius = 1.5

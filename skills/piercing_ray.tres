@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PiercingRaySkill" format=3]
+
+[ext_resource type="Script" path="res://scripts/skills/piercing_ray_skill.gd" id="1_skill"]
+
+[resource]
+script = ExtResource("1_skill")
+name = "Piercing Ray"
+description = "A big ray of light at the target that pierces every enemy in its path (280 damage). The aim tracks the target during the cast and locks 0.2 s before firing: changing direction or dashing in the last moment dodges it."
+note = "Ignores 50% of blocking and defense (applies once the stats system exists)."
+icon = 2
+color = Color(1, 0.95, 0.7, 1)
+energy_cost = 30.0
+cooldown = 8.0
+skill_range = 120.0
+hit_radius = 1.0

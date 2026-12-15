@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CharacterDef" load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/character_def.gd" id="1_def"]
+[ext_resource type="PackedScene" path="res://scenes/swordsman_model.tscn" id="2_model"]
+[ext_resource type="Script" path="res://scripts/sword/sword_caster.gd" id="3_attack"]
+[ext_resource type="Resource" path="res://skills/reavers_hook.tres" id="4_hook"]
+[ext_resource type="Resource" path="res://skills/leaping_strike.tres" id="5_leap"]
+[ext_resource type="Resource" path="res://skills/battle_fury.tres" id="6_fury"]
+[ext_resource type="Resource" path="res://skills/rush.tres" id="7_rush"]
+[ext_resource type="Resource" path="res://skills/heavensplitter.tres" id="8_ult"]
+[ext_resource type="Script" path="res://scripts/skills/skill.gd" id="9_skill"]
+[ext_resource type="Resource" path="res://skills/heavy_blow.tres" id="10_blow"]
+
+[resource]
+script = ExtResource("1_def")
+name = "Swordsman"
+model = ExtResource("2_model")
+basic_attack = ExtResource("3_attack")
+known = Array[ExtResource("9_skill")]([ExtResource("4_hook"), ExtResource("5_leap"), ExtResource("10_blow"), ExtResource("6_fury"), ExtResource("7_rush"), ExtResource("8_ult")])
+loadout = Array[ExtResource("9_skill")]([ExtResource("4_hook"), ExtResource("5_leap"), ExtResource("6_fury"), ExtResource("7_rush"), ExtResource("8_ult")])

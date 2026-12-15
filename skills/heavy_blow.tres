@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HeavyBlowSkill" format=3]
+
+[ext_resource type="Script" path="res://scripts/sword/heavy_blow_skill.gd" id="1_skill"]
+
+[resource]
+script = ExtResource("1_skill")
+name = "Heavy Blow"
+description = "Raise the sword and slam it into the ground: a shockwave 14 m long and 4 m wide (walls stop it), 220 damage and a 1.5 s stun to everything in it. The rectangle on the ground locks 0.2 s before the slam: step aside or jump over it to escape."
+icon = 10
+color = Color(0.95, 0.7, 0.45, 1)
+energy_cost = 30.0
+cooldown = 10.0
+skill_range = 14.0
+hit_radius = 1.4

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Item" format=3]
+
+[ext_resource type="Script" path="res://scripts/inventory/item.gd" id="1_item"]
+
+[resource]
+script = ExtResource("1_item")
+name = "Mend"
+description = "Healing spell. Restores 200 health for 35 energy. Never runs out."
+icon = 2
+color = Color(0.55, 0.95, 0.6, 1)
+max_stack = 1
+consumable = false
+heal = 200.0
+energy_cost = 35.0
+cooldown = 4.0

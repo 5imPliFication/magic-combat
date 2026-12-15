@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RushSkill" format=3]
+
+[ext_resource type="Script" path="res://scripts/sword/rush_skill.gd" id="1_skill"]
+
+[resource]
+script = ExtResource("1_skill")
+name = "Rush"
+kind = 1
+description = "Charge straight at the locked target (up to 40 m, even up into the air), stopping within sword reach. Instant; using it mid-cast drops the cast (refunded)."
+requires_target = true
+icon = 8
+color = Color(0.85, 0.92, 1, 1)
+energy_cost = 20.0
+cooldown = 6.0
+cast_time = 0.0
+interruptible = false
+slows_caster = false
